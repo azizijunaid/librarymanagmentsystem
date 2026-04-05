@@ -1,0 +1,28 @@
+<div class="min-h-screen bg-gray-50">
+  <!-- Header -->
+  <header class="bg-indigo-600 text-white shadow-md">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold">Library Management System</h1>
+      <nav>
+        <ul class="flex space-x-6">
+          <li><a routerLink="/books" class="hover:underline">Browse Books</a></li>
+          <li><a routerLink="/borrower/borrowed" class="hover:underline">My Books</a></li>
+          <li><a routerLink="/librarian/manage" class="hover:underline">Manage Books</a></li>
+          <li><a routerLink="/auth/login" class="hover:underline">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container mx-auto px-4 py-8">
+    <router-outlet></router-outlet>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-6 mt-8">
+    <div class="container mx-auto px-4 text-center">
+      <p>&copy; 2026 Library Management System. All rights reserved.</p>
+    </div>
+  </footer>
+</div>

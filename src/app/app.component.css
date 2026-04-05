@@ -1,0 +1,6 @@
+/* Global styles for the library management system */
+.container {
+  @apply max-w-7xl mx-auto;
+}
+
+/* Additional component-specific styles can be added here */
